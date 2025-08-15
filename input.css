@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+a {
+  color: inherit;
+}
+
+.third {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: center;
+  background-size: cover;
+  background: linear-gradient(rgba(0, 0, 0, 0.132), rgba(0, 0, 0, 0.11)),
+    url(rr.webp);
+}
+
+.container {
+  width: 600px;
+  height: 70vh;
+  display: flex;
+  backdrop-filter: blur(6px) saturate(160%);
+  -webkit-backdrop-filter: blur(6px) saturate(160%);
+  background-color: rgba(240, 240, 240, 0.51);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.container div {
+  width: 50%;
+  height: 100%;
+}
+.right {
+  position: relative;
+  left: 156px;
+  top: -15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.right button {
+  width: 120px;
+  height: 40px;
+  background-color: transparent;
+  color: aliceblue;
+  opacity: 0.8;
+  border-radius: 6px;
+}
+.right button:hover {
+  opacity: 1;
+}
+.right #one {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffffff80;
+  width: 400px;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+.right #two {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffffff80;
+  width: 400px;
+  margin-bottom: 30px;
+}

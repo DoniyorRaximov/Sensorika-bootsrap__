@@ -1,0 +1,158 @@
+.body{
+    background-color: #f2f2f2;
+}
+.nav{
+    border-bottom-color: grey;
+    background-color: white;
+    box-shadow: 0px 3px 4px rgb(176, 176, 176) ;
+}
+
+.logo{
+    margin-left: 265px;
+    margin-top: -8px;
+}
+
+.menu{
+    height: 30px;
+    width: 30px;
+    position: absolute;
+    margin-top: 14px;
+    margin-left: 220px;   
+}
+
+.box_1{
+    position: absolute;
+    margin-top: -50px;
+    margin-left: 500px;
+    font-size: 23px;
+    border-radius: 5px;
+    border-color: white;
+    width: 400px;
+}
+
+.img_1{
+    width: 15px;
+    height:15px;
+    position: absolute;
+    margin-top: -40px;
+    margin-left: 480px;
+}
+
+.h2_1{
+    color: rgb(0, 157, 255);
+    cursor: pointer;
+    position: absolute;
+    margin-top: -50px;
+    font-size: 18px;
+    margin-left: 1000px;
+}
+.h2_2{
+    color: red;
+    position: absolute;
+    margin-top: -50px;
+    font-size: 18px;
+    margin-left: 1100px;
+
+}
+
+.h2_2:hover{
+    color: rgb(0, 157, 255);
+    cursor: pointer;
+}
+
+.h1_1{
+    font-size: 40px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: absolute;
+    margin-left: 200px;
+}
+
+.btn_1{
+    font-size: 15px;
+    background-color:  rgb(0, 157, 255);
+    color: white;
+    border-radius: 5px;
+    border-color:#f2f2f2 ;
+    margin-top: 45px;
+    margin-left: 1100px;
+}
+
+.btn_1:hover{
+    background-color:  rgb(0, 112, 182);
+}
+
+.card_1{
+    width:180px ;
+    height: 270px;
+    position: absolute;
+    background-color: white;
+    border-radius: 5px;
+    margin-left: 200px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.in_div_1{
+    width: 180px;
+    height: 120px;
+    background-color:rgb(144, 205, 243) ;
+    position: relative;
+}
+
+.card_2{
+    width:180px ;
+    height: 270px;
+    position: absolute;
+    background-color: white;
+    border-radius: 5px;
+    margin-left: 450px;
+    margin-top: 40px;
+    text-align: center;
+}
+.card_3{
+    width:180px ;
+    height: 270px;
+    position: absolute;
+    background-color: white;
+    border-radius: 5px;
+    margin-left: 700px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.card_4{
+    width:180px ;
+    height: 270px;
+    position: absolute;
+    background-color: white;
+    border-radius: 5px;
+    margin-left: 950px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.card_5{
+    width:180px ;
+    height: 270px;
+    position: absolute;
+    background-color: white;
+    border-radius: 5px;
+    margin-left: 1200px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+
+.section_2{
+    position: absolute;
+    margin-top: 300px;
+}
+
+.section_3{
+    position: absolute;
+    margin-top: 600px;
+}
+.section_4{
+    position: absolute;
+    margin-top: 900px;
+}
